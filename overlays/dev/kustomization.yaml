@@ -9,4 +9,4 @@ resources:
 images:
 - name: staybook-front
   newName: ghcr.io/pochetalex/staybook-front
-  newTag: sha-50cb92a
+  newTag: sha-3cbb6e6
