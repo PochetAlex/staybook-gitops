@@ -8,7 +8,7 @@ resources:
 images:
   - name: staybook-front
     newName: ghcr.io/pochetalex/staybook-front
-    newTag: sha-3cbb6e6
+    newTag: latest
 patches:
   - path: front-nodeport.yaml
     target:
